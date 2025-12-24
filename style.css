@@ -1,0 +1,39 @@
+.bg-image{
+    background-image: url(https://placehold.co/1290x500);
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.footer-height{
+    height: 200px;
+    color: aliceblue;
+    
+}
+
+.head-content{
+    color: rgb(227, 52, 75);
+    text-align: center;
+    padding-top: 100px;
+}
+
+.product{
+    background-color: #CFC3C3;
+    border-radius: 10px;
+    height: 240px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.product-img{
+   
+    padding-top: 20px;
+}
+
+.user-form{
+    background-color: #808080;
+    width: 700px;
+   margin: auto;
+}
+
